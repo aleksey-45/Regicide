@@ -6,12 +6,11 @@
 
 作者：[RoFtaCD](https://github.com/aleksey-45) 与 [@MatutinoLux03](https://github.com/MatutinoLux03)
 
-## 分工
+## 作者
 
+- **@RoFtaCD**：核心规则与联机框架、经典/无尽模式主循环、塔罗牌系统、房间与 I/O 封装。
 - **@MatutinoLux03**：实现了**账号系统**（注册/登录、玩家数据、成就与排行榜）。
-- **RoFtaCD**：核心规则与联机框架、经典/无尽模式主循环、塔罗牌系统、房间与 I/O 封装。
-
-> 后来的图形化版本 [`old_kingslayer`](https://github.com/aleksey-45/old_kingslayer) 实现了罪孽系统，由 **@MatutinoLux03** 实现。
+- 后来**@RoFtaCD**实现了游戏的图形化版本 [`old_kingslayer`](https://github.com/aleksey-45/old_kingslayer) ，其中罪孽系统由 **@MatutinoLux03** 实现。
 
 ## 玩法
 
