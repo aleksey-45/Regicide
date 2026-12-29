@@ -1,0 +1,52 @@
+Regucide
+
+Basic Information: 
+
+Regucide is a kind of card game. It supports 1~4 player(s) to play.
+Player should work together to fight against 12 bosses (4 Jacks,4 Queens and 4 Kings).
+
+Cards:
+
+Cards have 13 kinds of number on it. They are A,2,3,4,5,6,7,8,9,10,J,Q,K.
+When player deck the cards, the boss' HP will reduce corresponding point(1,2,3,4,5,6,7,8,9,10,10,15,20).
+Also, each card has a suit. They are Spade,Heart,Diamond and Club. 
+Each suit has a extra effect on the boss. 
+We called the point of the number on the card x.
+Spade: boss' Attack will reduce x.
+Heart: choose a card in discard heap randomly and put it back to card heap until cards heap increase x cards or the heap is empty.
+Diamond: players get a card from the top of card heap in turns until they get x new cards total, nobody can get more cards or the heap is empty.  
+Club: boss' HP will reduce x again.
+Besides, joker and JOKER will let the player deck them need not discard cards in this turn and let this boss' ability invailed. 
+
+Discard:
+
+When boss' Attack is x, player must discard some cards and sum of points on cards should more than x or equal to x.
+When boss' Attack is less than 1, player need not discard cards.
+
+Boss
+
+Boss will appear at the order of Jack,Queen and King.
+In a group of boss, 4 suits of bosses will appear randomly.
+Boss' ability: when player face a boss, buff of the boss' suit will be invailed.
+at the beginning, Jack have 20 HP and 10 Attack, Queen have 30 HP and 15 Attack, King have 40 HP and 20 Attack.
+
+Win & Lose
+
+When boss' HP is less than 1, the boss dies and next boss will appear.
+When all of bosses die, players win.
+When one player cannot discard the required points, all the players lose.
+
+Pet cards:
+
+A is the pet card. player can deck it with another cards.
+The points will be added and the buff will apply at the same time.
+
+Addtional Information:
+
+cards have the same points can be decked at the same time.
+But players ensure the sum of points is not more than 10.
+The points will be added and the buff will apply at the same time.
+
+The limit of cards which players keep in hand should not more than 9-number of players.
+When 3 players play the game, card heap will have joker.
+When 4 players play the game, card heap will have joker and JOKER.

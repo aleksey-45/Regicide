@@ -1,0 +1,19 @@
+# build artifacts
+play
+play.exe
+*.exe
+*.o
+*.out
+
+# runtime data
+room*/
+room_list.data
+room_list.txt
+standing_info.data
+standing_info.txt
+account/
+*.data
+
+# editor / OS
+.DS_Store
+Thumbs.db

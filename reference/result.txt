@@ -1,0 +1,13 @@
+Game over.
+
+RoFtaCD, RoaF and RtD were killed by SPADE KING.
+
+ROUND: 31  DIFFICULTY: GUYS
+
+RoFtaCD: Attack 31, Defence 15, Draw 20, Recycle 15, Kill 5, Capture 2, Disable 1  
+RoaF: Attack 31, Defence 17, Draw 20, Recycle 15, Kill 2, Capture 2, Disable 1  
+RtD: Attack 31, Defence 15, Draw 20, Recycle 15, Kill 1, Capture 2, Disable 1  
+
+MVP: RoFtaCD
+
+Who is your daddy ?
